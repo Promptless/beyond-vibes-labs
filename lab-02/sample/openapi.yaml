@@ -1,0 +1,35 @@
+openapi: 3.0.3
+info:
+  title: Ferrylog API
+  version: 2.4.0
+servers:
+  - url: https://api.ferrylog.example/v2
+paths:
+  /v1/users:
+    post:
+      operationId: createUser
+      deprecated: true
+      summary: Create a user. Deprecated in 2.3; use POST /v2/accounts instead.
+  /v2/accounts:
+    post:
+      operationId: createAccount
+      summary: Create an account.
+      description: Creates an account and sends the owner an email to recieve their first API key.
+  /v2/jobs:
+    get:
+      operationId: listJobs
+      summary: List jobs.
+    post:
+      operationId: createJob
+      summary: Create a job.
+  /v2/jobs/{jobId}:
+    get:
+      operationId: getJob
+      summary: Get a job.
+    delete:
+      operationId: cancelJob
+      summary: Cancel a job.
+  /v2/jobs/{jobId}/runs:
+    get:
+      operationId: listRuns
+      summary: List a job's runs.

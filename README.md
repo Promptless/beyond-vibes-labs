@@ -1,8 +1,6 @@
 # Beyond Vibes AI Labs
 
-Hands-on sessions where you test your own AI agent setup on a real documentation task and score the result against a maintainer-validated rubric. "It looks good" becomes a number you can explain.
-
-Every task comes from [DoGBench](https://dogbench.ai), Promptless's benchmark of documentation work drawn from real pull requests in open-source projects. You bring the agent you use every day, with your own instructions, skills, and model. The lab supplies the task, the rubric, and the sheets for scoring and tagging.
+Free hands-on sessions for docs teams who already run AI agents. Each lab takes one question the docs community keeps asking, and you work it with the agent you use every day, with your own instructions, skills, and model. You leave with something you built and a result you can explain.
 
 Hosted by [Promptless](https://promptless.ai).
 
@@ -10,9 +8,12 @@ Hosted by [Promptless](https://promptless.ai).
 
 | Lab | Date | Task |
 | --- | --- | --- |
-| [Lab #01: Score your agent's docs patch](lab-01/README.md) | Wed Nov 18, 2026 | Document a new multi-file CLI option in Doc Detective |
+| [Lab #01: Score your agent's docs patch](lab-01/README.md) | Wed Nov 18, 2026 | Document a new multi-file CLI option in Doc Detective, and score the patch against a DoGBench rubric |
+| [Lab #02: Agent instructions rot. Let's fix them.](lab-02/README.md) | Wed Dec 9, 2026 | Audit a sample set of agent instructions for rot, and take one fix from broken to shipped with a check that proves it |
 
 ## Citing DoGBench
+
+Lab 01's task and rubric come from [DoGBench](https://dogbench.ai), Promptless's benchmark of documentation work drawn from real pull requests in open-source projects.
 
 > Frances Liu, Manny Silva, Paige Calvert, Ayu Adiati, and Sarah Sanders. 2026. *DogBench: Can Agents Meet Expert Standards for User-Facing Documentation?* https://dogbench.ai
 
