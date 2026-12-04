@@ -1,0 +1,17 @@
+site_name: Ferrylog docs
+docs_dir: docs
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+nav:
+  - Home: index.md
+  - Quickstart: guides/quickstart.md
+  - Python client: guides/python-client.md
+  - Tutorials: tutorials/index.md
+  - Troubleshooting: troubleshooting/index.md
+  - API reference: generated/api-reference.md
+  - Release notes: release-notes.md
+  - Glossary: glossary.md
+  - Style guide: contributing/style-guide.md

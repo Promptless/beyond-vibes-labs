@@ -3,3 +3,5 @@
 lab-01/tasks/*.env text eol=lf
 # Verified byte-for-byte against DoGBench's frozen prompts.
 lab-01/tasks/*.prompt.md -text
+# Lab 02 checks count lines and compare bytes, so the sample and prompts keep LF endings everywhere.
+lab-02/** text eol=lf
